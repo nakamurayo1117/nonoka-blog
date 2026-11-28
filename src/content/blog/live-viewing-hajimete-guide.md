@@ -8,6 +8,20 @@ updatedDate: 2026-11-28
 
 <p style="font-size:0.85em;color:#888;margin:0 0 1em;">この記事にはプロモーションを含みます。</p>
 
+<div class="summary-box">
+
+**この記事でわかること**
+- ライブビューイングのチケットの取り方
+- 18時開演の日の時間割
+- 持ち物と、映画館でのマナー
+- 終わったあとの感想会の場所
+
+**こんな人におすすめ**
+- ライブビューイングに初めて行く人
+- 友だちと観たあと、どこで話すか決めたい人
+
+</div>
+
 ## 目次
 - [ライブビューイングってどんなもの？](#ライブビューイングってどんなもの)
 - [チケットの取り方](#チケットの取り方)
@@ -167,8 +181,11 @@ updatedDate: 2026-11-28
 
 人数が多いときや、グッズを並べて写真を撮りたいときは、**映画館の近くのレンタルスペース**を借りておくのも一つの方法です。ライブビューイングの日は、映画館の近くのお店が同じ公演を観た人で混みやすいので、早めに押さえておくと安心です。
 
-> 映画館の近くで、感想会ができるレンタルスペースを探せます。<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" rel="nofollow sponsored noopener" target="_blank">レンタルスペースを探す（インスタベース）</a>
-> <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" alt="">
+<div class="cta-box">
+映画館の近くで、感想会ができるレンタルスペースを探せます。<br>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" rel="nofollow sponsored noopener" target="_blank">レンタルスペースを探す（インスタベース）</a>
+<img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" alt="">
+</div>
 
 <div class="nonoka-comment">
 <img src="/images/nonoka-icon.png" alt="ののか">
