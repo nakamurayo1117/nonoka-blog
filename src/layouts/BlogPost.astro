@@ -420,6 +420,13 @@ const slotHtml = await Astro.slots.render('default');
 				margin-top: 4px;
 				line-height: 1.5;
 			}
+			.author-link {
+				margin-left: 0.5em;
+				white-space: nowrap;
+			}
+			@media (max-width: 560px) {
+				.author-box { padding: 0.8rem 0.9rem; gap: 10px; }
+			}
 		</style>
 	</head>
 
@@ -450,7 +457,7 @@ const slotHtml = await Astro.slots.render('default');
 						<div class="author-info">
 							<div class="author-name">ののか</div>
 							<div class="author-desc">おでかけ好きの案内役</div>
-							<div class="author-bio">東京在住。2026年10月まで、六本木でレンタルスペース『DEARROOM』を運営していました。その経験をもとに、東京のおでかけを時間割でまとめています。</div>
+							<div class="author-bio">元・六本木のレンタルスペース運営者。東京のおでかけを時間割でまとめています。<a href="/profile/" class="author-link">運営者情報</a></div>
 						</div>
 					</div>
 					<Fragment set:html={slotHtml} />
