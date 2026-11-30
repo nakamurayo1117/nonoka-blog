@@ -166,7 +166,7 @@ heroImageAlt: '大きなスクリーンのある部屋で、料理を囲んで�
 
 買い出しを誰がやるかだけ、先に決めておくとスムーズです。会場に直接集合して、1人か2人が先に買っておく形がよく使われます。
 
-**▶ 費用を抑えるコツはこちら：[推し活で貸し切りスペースを安く使うコツって？少人数でも気軽に楽しむ方法](https://www.oshikatsu-room.com/blog/oshi-katsu-kashikiri-yasui-tips/)**
+**▶ 費用を抑えるコツはこちら：[レンタルスペースを安く借りるコツ8つ｜料金の見方と、損しない予約の時間割](https://www.oshikatsu-room.com/blog/oshi-katsu-kashikiri-yasui-tips/)**
 
 ---
 
