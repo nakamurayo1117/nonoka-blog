@@ -317,6 +317,8 @@ intent: 'soft'
 
 **▶ 深夜の試合をみんなで観るなら：[スポーツ観戦をみんなで見るならどこ？深夜・早朝の試合も見られる場所](https://www.oshikatsu-room.com/blog/sports-kansen-kashikiri-space/)**
 
+**▶ 新宿で終電を逃したときはこちら：[新宿で終電を逃したら？始発4:43までの過ごし方と時間割｜温泉・ネカフェ・ホテル](https://www.oshikatsu-room.com/blog/shinjuku-shuden-nogashita/)**
+
 ---
 
 ## 💡 始発まで快適に過ごすコツ
