@@ -69,6 +69,8 @@ intent: 'soft'
 <div class="bubble">会場を先に決めてしまって、当日「机がない」と気づくパターンをよく聞きます。何をするかを先に固めておくと選びやすいですよ。</div>
 </div>
 
+**▶ 次に読むならこれ：[飲み会や打ち上げはどこでやる？幹事が困らない場所の選び方](https://www.oshikatsu-room.com/blog/nomikai-uchiage-rental-space/)**
+
 ---
 
 ## ☕ カフェで開く場合

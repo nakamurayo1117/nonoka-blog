@@ -74,6 +74,8 @@ intent: 'soft'
 <div class="bubble">「声を出したいか」を最初に決めるのが大事。ここを曖昧にしたまま場所を決めると、当日に我慢することになるよ。</div>
 </div>
 
+**▶ 次に読むならこれ：[六本木で終電を逃したら？始発まで過ごせる場所を人数別に比較](https://www.oshikatsu-room.com/blog/roppongi-shuden-nogashita/)**
+
 ---
 
 ## ⏰ 時間帯で、選べる場所が変わる

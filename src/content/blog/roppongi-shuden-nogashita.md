@@ -83,6 +83,8 @@ intent: 'soft'
 <div class="bubble">「とりあえず朝まで」と決めたら、まず人数と目的を確認するのがおすすめです。そこが決まると、選択肢がかなり絞れますよ。</div>
 </div>
 
+**▶ 次に読むならこれ：[新宿で終電を逃したら？始発4:43までの過ごし方と時間割｜温泉・ネカフェ・ホテル](https://www.oshikatsu-room.com/blog/shinjuku-shuden-nogashita/)**
+
 ---
 
 ## 📚 選択肢1：漫画喫茶・ネットカフェ

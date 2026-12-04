@@ -71,6 +71,8 @@ heroImageAlt: '座敷の個室で、夜景の見える窓を背に仲間と乾�
 
 **▶ 場所選びの基本はこちら：[飲み会や打ち上げはどこでやる？幹事が困らない場所の選び方](https://www.oshikatsu-room.com/blog/nomikai-uchiage-rental-space/)**
 
+**▶ 次に読むならこれ：[新宿で終電を逃したら？始発4:43までの過ごし方と時間割｜温泉・ネカフェ・ホテル](https://www.oshikatsu-room.com/blog/shinjuku-shuden-nogashita/)**
+
 ---
 
 ## 🏢 居酒屋・個室・レンタルスペースの違い
