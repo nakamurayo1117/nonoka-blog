@@ -11,7 +11,8 @@
     "preview": "astro preview",
     "astro": "astro",
     "indexnow": "node scripts/indexnow.mjs",
-    "photos": "node scripts/import-photos.mjs"
+    "photos": "node scripts/import-photos.mjs",
+    "check:ads": "node scripts/check-ads.mjs"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.6",
