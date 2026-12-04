@@ -212,10 +212,3 @@ A. まず、推し活の時間を「自分を満たすための文化的な時�
 <a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" rel="nofollow sponsored noopener" target="_blank">レンタルスペースを探す（インスタベース）</a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" alt="">
 </div>
-
----
-好きを、全力で。
-
-推しへの愛に、妥協したくない。
-そんな気持ちから、六本木でシネマルームを運営していました。
-このブログは、推し活をもっと豊かにしたいすべての人へ向けて。
