@@ -73,6 +73,8 @@ heroImageAlt: 'ソファとローテーブルが置かれた、暖色の間接�
 <div class="bubble">旅行で疲れるのって、歩いた距離より「決まらない時間」なんだよね。次どこ行く？って立ち止まってる時間がいちばんきつい。</div>
 </div>
 
+**▶ 次に読むならこれ：[東京駅で新幹線までの時間、どう過ごす？残り30分・1時間・2時間・3時間の時間割](https://www.oshikatsu-room.com/blog/tokyo-station-shinkansen-jikan/)**
+
 ---
 
 ## ☕ 大人数だとカフェに入れない

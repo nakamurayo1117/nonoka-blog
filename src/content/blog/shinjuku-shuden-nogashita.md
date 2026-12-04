@@ -49,6 +49,8 @@ intent: 'soft'
 <div class="bubble">終電を逃して焦ると、とりあえず駅のまわりを歩きまわりがち。まずは「何時まで、どこで、いくらで過ごすか」を決めるのが先ですよ。</div>
 </div>
 
+**▶ 次に読むならこれ：[六本木で終電を逃したら？始発まで過ごせる場所を人数別に比較](https://www.oshikatsu-room.com/blog/roppongi-shuden-nogashita/)**
+
 ## 新宿の始発は何時？
 
 新宿駅の主な始発は、次のとおりです。

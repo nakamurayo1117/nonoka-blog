@@ -90,6 +90,8 @@ intent: 'soft'
 
 ここから先は、この中のどれをやるにしても必要になる「準備の進め方」をまとめています。場所・飾り付け・持ち物の順に見ていきましょう。
 
+**▶ 次に読むならこれ：[カラオケで生誕祭をやるには？持ち物・飾り付けの許可・当日の流れ](https://www.oshikatsu-room.com/blog/oshi-seitansai-karaoke-junbi-enshutu-mochimono/)**
+
 ---
 
 ## 🗓 時間割：ひとりで祝う1日、仲間と祝う3時間

@@ -73,6 +73,8 @@ heroImageAlt: '大きなスクリーンのある部屋で、料理を囲んで�
 <div class="bubble">幹事が一番疲れるのって、実は当日より「決まらない時間」なんだよね。優先順位を1つ決めちゃうのが近道。</div>
 </div>
 
+**▶ 次に読むならこれ：[六本木で終電を逃したら？始発まで過ごせる場所を人数別に比較](https://www.oshikatsu-room.com/blog/roppongi-shuden-nogashita/)**
+
 ---
 
 ## 📊 4つの選択肢を、飲み会の目線で比べる

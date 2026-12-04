@@ -63,6 +63,8 @@ intent: 'soft'
 
 **▶ 駅直結で雨でも濡れずに行ける場所：[麻布台ヒルズはデートに使える？実際に歩いてわかった滞在時間と過ごし方](https://www.oshikatsu-room.com/blog/azabudai-hills-date/)**
 
+**▶ 次に読むならこれ：[雨の日の東京デート、駅から濡れずに行ける場所は？屋内で1日過ごせる時間割3コース](https://www.oshikatsu-room.com/blog/tokyo-ame-no-hi-date/)**
+
 ---
 
 ## 🎨 六本木の室内デートスポット：美術館・ミュージアム編

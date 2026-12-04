@@ -82,6 +82,8 @@ intent: 'soft'
 <div class="bubble">人数が決まってから場所を探す方が、迷わずに済むと思います。人数によって選択肢がかなり絞られるので。</div>
 </div>
 
+**▶ 次に読むならこれ：[ハロウィンパーティーのアイデア集｜飾り付け・料理・ゲーム【2026年】](https://www.oshikatsu-room.com/blog/halloween-party-idea/)**
+
 ---
 
 ## 🏠 選択肢1：自宅で開く

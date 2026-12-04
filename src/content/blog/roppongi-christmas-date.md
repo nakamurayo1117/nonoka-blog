@@ -66,6 +66,8 @@ intent: 'soft'
 
 **▶ 3か所のイルミネーションの詳しい時間はこちら：[六本木イルミネーション2026｜点灯時間は何時から何時まで？3か所を回る順番も](https://www.oshikatsu-room.com/blog/roppongi-illumination/)**
 
+**▶ 次に読むならこれ：[麻布台ヒルズはデートに使える？実際に歩いてわかった滞在時間と過ごし方](https://www.oshikatsu-room.com/blog/azabudai-hills-date/)**
+
 ---
 
 ## 🌃 時間割1：イブの仕事帰りに会う（平日の夜）

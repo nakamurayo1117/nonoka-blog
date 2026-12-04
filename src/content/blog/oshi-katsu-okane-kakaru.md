@@ -68,6 +68,8 @@ intent: 'soft'
 <div class="bubble">「気づいたら今月も使いすぎてた」って私も毎月のことだったな〜笑。でもその"気づきにくさ"が推し活出費の怖いところだよね！</div>
 </div>
 
+**▶ 次に読むならこれ：[推し活、お金がないから諦めるしかない？いいえ、工夫次第で続けられます](https://www.oshikatsu-room.com/blog/oshi-katsu-okane-nai-kufu/)**
+
 ---
 
 ## 🤝 悩んでいるのはあなただけじゃない
