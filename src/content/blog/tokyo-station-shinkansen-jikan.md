@@ -62,7 +62,7 @@ intent: 'soft'
 
 年末年始は、駅の中もお店も、ふだんよりずっと混み合います。お弁当を買うのにも並ぶので、時間には余裕を持っておいてください。
 
-**▶ 次に読むならこれ：[羽田空港で飛行機までの時間、どう過ごす？保安検査の締め切りから逆算する時間割【国内線】](https://www.oshikatsu-room.com/blog/haneda-airport-jikan/)**
+**▶ 次に読むならこれ：[羽田空港は何分前に着けばいい？保安検査の締め切り一覧と、飛行機までの時間割【国内線】](https://www.oshikatsu-room.com/blog/haneda-airport-jikan/)**
 
 ---
 
@@ -201,7 +201,7 @@ A. 東京駅のまわりで、食事と散歩までできます。荷物を預�
 
 **▶ 東京観光で休める場所はこちら：[東京観光の休憩場所はどこ？大人数で荷物を置いて六本木を回る方法](https://www.oshikatsu-room.com/blog/tokyo-kanko-kyukei-basho/)**
 
-**▶ 飛行機で帰るなら、羽田空港での過ごし方はこちら：[羽田空港で飛行機までの時間、どう過ごす？保安検査の締め切りから逆算する時間割【国内線】](https://www.oshikatsu-room.com/blog/haneda-airport-jikan/)**
+**▶ 飛行機で帰るなら、羽田空港での過ごし方はこちら：[羽田空港は何分前に着けばいい？保安検査の締め切り一覧と、飛行機までの時間割【国内線】](https://www.oshikatsu-room.com/blog/haneda-airport-jikan/)**
 
 <div class="cta-box">
 少人数でも、部屋ごと借りられるレンタルスペースがあります。人数・エリア・日時から探せます。<br>
