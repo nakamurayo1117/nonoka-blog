@@ -40,7 +40,7 @@ intent: 'soft'
 <div class="bubble">チョコの祭典は、行く日を決めるところから勝負が始まります。お目当てのブランドが、どのPARTに出るかを先に確かめておきましょう。</div>
 </div>
 
-**▶ 次に読むならこれ：[麻布台ヒルズはデートに使える？実際に歩いてわかった滞在時間と過ごし方](https://www.oshikatsu-room.com/blog/azabudai-hills-date/)**
+**▶ 次に読むならこれ：[バレンタインデートは東京のどこで？2027年2月14日（日）の時間割と、予約のコツ](https://www.oshikatsu-room.com/blog/valentine-date-tokyo-2027/)**
 
 ## サロン・デュ・ショコラ2027の日程
 
