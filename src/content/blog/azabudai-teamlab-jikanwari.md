@@ -139,7 +139,7 @@ intent: 'soft'
 
 麻布台ヒルズのショップは20時、レストランは23時に閉まります。夜の過ごし方は、こちらで詳しくまとめています。
 
-**▶ 夜の麻布台ヒルズはこちら：[麻布台ヒルズは何時まで？営業時間と夜の過ごし方、閉まる時間から組む時間割](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
+**▶ 夜の麻布台ヒルズはこちら：[麻布台ヒルズの夜の過ごし方｜仕事帰りの夜ごはん・ライトアップ・チームラボの回り方](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
 
 ---
 
