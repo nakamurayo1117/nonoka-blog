@@ -144,7 +144,7 @@ intent: 'soft'
 
 **▶ 麻布台ヒルズの過ごし方はこちら：[麻布台ヒルズはデートに使える？実際に歩いてわかった滞在時間と過ごし方](https://www.oshikatsu-room.com/blog/azabudai-hills-date/)**
 
-**▶ 夜の麻布台ヒルズの営業時間はこちら：[麻布台ヒルズの夜の過ごし方｜仕事帰りの夜ごはん・ライトアップ・チームラボの回り方](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
+**▶ 夜の麻布台ヒルズの営業時間はこちら：[麻布台ヒルズは何時から何時まで？ショップ・マーケット・レストラン・チームラボの営業時間と年末年始](https://www.oshikatsu-room.com/blog/azabudai-hills-eigyo-jikan/)**
 
 ---
 
