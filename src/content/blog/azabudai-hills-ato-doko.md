@@ -73,7 +73,7 @@ updatedDate: 2026-08-22
 <div class="bubble">麻布台ヒルズって、行ってみると意外とコンパクトなんですよね。そのあとどうするかを決めておくと、一日がきれいにまとまると思います。</div>
 </div>
 
-**▶ 次に読むならこれ：[麻布台ヒルズは何時まで？営業時間と夜の過ごし方、閉まる時間から組む時間割](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
+**▶ 次に読むならこれ：[麻布台ヒルズの夜の過ごし方｜仕事帰りの夜ごはん・ライトアップ・チームラボの回り方](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
 
 ---
 
