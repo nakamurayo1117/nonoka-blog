@@ -71,7 +71,7 @@ heroImageAlt: '大きなスクリーンの前に、ソファとローテーブ�
 <div class="cta-box">
 <strong>六本木でシアタールームを探す</strong><br>
 人数と日時を入れると、その時間に空いている部屋だけが出てきます。写真で、スクリーンの大きさや座り方も確かめられます。<br>
-<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" rel="nofollow sponsored noopener" target="_blank">インスタベースで空いている部屋を見る</a>
+<a href="https://px.a8.net/svt/ejp?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" rel="nofollow sponsored noopener" target="_blank">空いている部屋を探す</a>
 <img border="0" width="1" height="1" src="https://www12.a8.net/0.gif?a8mat=4BEPQ2+2OIG96+5M94+5YJRM" alt="">
 </div>
 
