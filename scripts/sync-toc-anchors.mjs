@@ -1,7 +1,10 @@
 // Sync hand-written "## 目次" links in src/content/blog/*.md to the real
 // heading ids Astro generates at build time (github-slugger via
-// @astrojs/markdown-remark's rehypeHeadingIds). Only the "(#...)" anchor
-// part of each toc line is rewritten; the visible "[text]" is untouched.
+// @astrojs/markdown-remark's rehypeHeadingIds). The "(#...)" anchor part of
+// each toc line is rewritten. The visible "[text]" is rewritten only when the
+// line already had an anchor and that anchor changed (= the heading was
+// renamed); it then becomes the new heading text, without a leading emoji.
+// Lines with an empty anchor "(#)" (new articles) keep their text as written.
 //
 // Usage:
 //   npm run build                          # dist/ must be up to date first
@@ -29,7 +32,8 @@ const targetSlug = args.find((a) => !a.startsWith('--'));
 
 const TOC_BLOCK_RE = /^## 目次\n((?:- \[.*\]\(#.*\)\n?)+)/m;
 const TOC_LINE_RE = /^- \[(.*)\]\(#(.*)\)$/;
-const H2_ID_RE = /<h2[^>]*\bid="([^"]*)"[^>]*>/g;
+const H2_RE = /<h2[^>]*\bid="([^"]*)"[^>]*>([\s\S]*?)<\/h2>/g;
+const LEADING_EMOJI_RE = /^[\p{Extended_Pictographic}\uFE0F\u200D\s]+/u;
 
 function getSlugs() {
 	const all = readdirSync(BLOG_SRC_DIR)
@@ -44,9 +48,23 @@ function getSlugs() {
 	return all;
 }
 
-function extractH2Ids(distHtmlPath) {
+function decodeEntities(s) {
+	return s
+		.replace(/&#x([0-9a-f]+);/gi, (_, h) => String.fromCodePoint(parseInt(h, 16)))
+		.replace(/&#(\d+);/g, (_, d) => String.fromCodePoint(Number(d)))
+		.replace(/&quot;/g, '"')
+		.replace(/&#39;|&apos;/g, "'")
+		.replace(/&lt;/g, '<')
+		.replace(/&gt;/g, '>')
+		.replace(/&amp;/g, '&');
+}
+
+function extractH2s(distHtmlPath) {
 	const html = readFileSync(distHtmlPath, 'utf-8');
-	return Array.from(html.matchAll(H2_ID_RE), (m) => m[1]);
+	return Array.from(html.matchAll(H2_RE), (m) => ({
+		id: m[1],
+		text: decodeEntities(m[2].replace(/<[^>]*>/g, '')).trim().replace(LEADING_EMOJI_RE, ''),
+	}));
 }
 
 function processArticle(slug) {
@@ -59,17 +77,17 @@ function processArticle(slug) {
 		return { slug, status: 'no-toc' };
 	}
 
-	let distHtmlIds;
+	let h2s;
 	try {
-		distHtmlIds = extractH2Ids(distPath);
+		h2s = extractH2s(distPath);
 	} catch {
 		return { slug, status: 'skip', reason: `dist output not found (${distPath}); run npm run build first` };
 	}
 
-	if (distHtmlIds[0] !== '目次') {
-		return { slug, status: 'skip', reason: `first H2 id is not "目次" (got "${distHtmlIds[0]}")` };
+	if (h2s[0]?.id !== '目次') {
+		return { slug, status: 'skip', reason: `first H2 id is not "目次" (got "${h2s[0]?.id}")` };
 	}
-	const contentIds = distHtmlIds.slice(1);
+	const contentH2s = h2s.slice(1);
 
 	const tocBlock = tocMatch[1];
 	const lines = tocBlock.replace(/\n$/, '').split('\n');
@@ -81,17 +99,23 @@ function processArticle(slug) {
 	if (parsed.some((p) => p === null)) {
 		return { slug, status: 'skip', reason: 'a toc line did not match the expected "- [text](#anchor)" format' };
 	}
-	if (parsed.length !== contentIds.length) {
+	if (parsed.length !== contentH2s.length) {
 		return {
 			slug,
 			status: 'skip',
-			reason: `toc item count (${parsed.length}) !== content H2 count (${contentIds.length})`,
+			reason: `toc item count (${parsed.length}) !== content H2 count (${contentH2s.length})`,
 		};
 	}
 
 	const before = tocBlock;
 	const after =
-		parsed.map((p, i) => `- [${p.text}](#${contentIds[i]})`).join('\n') + '\n';
+		parsed
+			.map((p, i) => {
+				const h = contentH2s[i];
+				const renamed = p.oldAnchor !== '' && p.oldAnchor !== h.id;
+				return `- [${renamed ? h.text : p.text}](#${h.id})`;
+			})
+			.join('\n') + '\n';
 
 	if (before === after) {
 		return { slug, status: 'unchanged', before, after };
