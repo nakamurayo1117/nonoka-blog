@@ -50,6 +50,8 @@ intent: 'soft'
 
 **▶ 次に読むならこれ：[六本木でクリスマスデート2026｜イルミ・マーケット・夕食を回る時間割3パターン](https://www.oshikatsu-room.com/blog/roppongi-christmas-date/)**
 
+クリスマスが終わったあと、12月26日からも見られるイルミネーションは「[クリスマス後も見られるイルミネーション｜1月・2月まで続く東京・関東の名所と時間割【2027】](https://www.oshikatsu-room.com/blog/illumination-after-christmas/)」に、年末年始の東京の過ごし方は「[年末年始の東京、元日に開いている場所は？大みそかから三が日の過ごし方と時間割【2026-2027】](https://www.oshikatsu-room.com/blog/nenmatsu-nenshi-tokyo/)」にまとめています。
+
 六本木のイルミネーションは、1か所だけ見て帰るのはもったいない場所です。
 
 けやき坂、東京ミッドタウン、麻布台ヒルズ。3か所とも歩いて回れる距離にあって、それぞれ雰囲気がまったく違います。

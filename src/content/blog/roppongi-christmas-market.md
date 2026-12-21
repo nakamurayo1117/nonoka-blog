@@ -48,6 +48,8 @@ intent: 'soft'
 
 **▶ 次に読むならこれ：[六本木イルミネーション2026｜点灯時間は何時から何時まで？3か所を回る順番も](https://www.oshikatsu-room.com/blog/roppongi-illumination/)**
 
+クリスマスが終わったあと、12月26日からも見られるイルミネーションは「[クリスマス後も見られるイルミネーション｜1月・2月まで続く東京・関東の名所と時間割【2027】](https://www.oshikatsu-room.com/blog/illumination-after-christmas/)」に、年末年始の東京の過ごし方は「[年末年始の東京、元日に開いている場所は？大みそかから三が日の過ごし方と時間割【2026-2027】](https://www.oshikatsu-room.com/blog/nenmatsu-nenshi-tokyo/)」にまとめています。
+
 今年の六本木では、クリスマスマーケットが2つ開かれます。
 
 六本木ヒルズと麻布台ヒルズです。期間も時間もまったく同じで、歩いて15分ほどの距離にあります。
