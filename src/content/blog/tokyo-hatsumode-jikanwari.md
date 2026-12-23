@@ -211,6 +211,8 @@ intent: 'soft'
 - **トイレは駅で済ませておく**：境内のトイレは長い列になりがちです
 - **人数が多いときは、待ち合わせ場所を駅の外に決める**：駅の改札前は、とても混み合います
 
+初詣のあとに、七福神めぐりで何か所か回りたい人は、「[東京の七福神めぐり2027｜港・日本橋・谷中の所要時間と、回る順番の時間割](https://www.oshikatsu-room.com/blog/tokyo-shichifukujin-meguri/)」も見てみてください。
+
 <div class="nonoka-comment">
 <img src="/images/nonoka-icon.png" alt="ののか">
 <div class="bubble">初詣は「何時に行くか」でぜんぜん違う体験になるよ。早起きして朝いちばんに行くと、空気も澄んでて気持ちいいからおすすめ。</div>
