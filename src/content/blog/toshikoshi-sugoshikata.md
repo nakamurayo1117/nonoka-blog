@@ -62,7 +62,7 @@ intent: 'soft'
 
 どれがいいかは、**誰と過ごしたいか**と、**年明けにどうしたいか**で決まります。
 
-**▶ 次に読むならこれ：[東京の初詣、混まない時間はいつ？明治神宮・浅草寺・増上寺・神田明神の時間割【2027】](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
+**▶ 次に読むならこれ：[東京の初詣2027｜明治神宮・浅草寺・増上寺の混雑する時間と、空いている時間の時間割](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
 
 ---
 
@@ -185,7 +185,7 @@ intent: 'soft'
 
 **▶ 夜の麻布台ヒルズはこちら：[麻布台ヒルズの夜の過ごし方｜仕事帰りの夜ごはん・ライトアップ・チームラボの回り方](https://www.oshikatsu-room.com/blog/azabudai-hills-yoru/)**
 
-**▶ 年明けの初詣を、混まない時間に行くならこちら：[東京の初詣、混まない時間はいつ？明治神宮・浅草寺・増上寺・神田明神の時間割【2027】](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
+**▶ 年明けの初詣を、混まない時間に行くならこちら：[東京の初詣2027｜明治神宮・浅草寺・増上寺の混雑する時間と、空いている時間の時間割](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
 
 ---
 

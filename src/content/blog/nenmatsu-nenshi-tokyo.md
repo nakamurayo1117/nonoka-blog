@@ -46,7 +46,7 @@ intent: 'soft'
 - 開いている：寺社、東京タワー、東京スカイツリー、映画館、カラオケ、コンビニ
 - 閉まりやすい：百貨店（初売りは1月2日か3日から）、多くの美術館・博物館
 
-**▶ 次に読むならこれ：[東京の初詣、混まない時間はいつ？明治神宮・浅草寺・増上寺・神田明神の時間割【2027】](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
+**▶ 次に読むならこれ：[東京の初詣2027｜明治神宮・浅草寺・増上寺の混雑する時間と、空いている時間の時間割](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
 
 年末年始の東京は、ふだんとはまったく違う街になります。
 
@@ -80,7 +80,7 @@ intent: 'soft'
 
 混む時間とすいている時間は、こちらにまとめています。
 
-**▶ 初詣を混まない時間に行くならこちら：[東京の初詣、混まない時間はいつ？明治神宮・浅草寺・増上寺・神田明神の時間割【2027】](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
+**▶ 初詣を混まない時間に行くならこちら：[東京の初詣2027｜明治神宮・浅草寺・増上寺の混雑する時間と、空いている時間の時間割](https://www.oshikatsu-room.com/blog/tokyo-hatsumode-jikanwari/)**
 
 ### 東京タワー
 
