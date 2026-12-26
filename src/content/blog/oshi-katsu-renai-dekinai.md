@@ -70,7 +70,7 @@ intent: 'soft'
 <div class="bubble">私もずっとこれでした。推しが輝きすぎて、現実の人と話すとどうしても比べてしまっていた時期があります。でもその気持ち、すごく自然なことだと思いますよ。</div>
 </div>
 
-**▶ 次に読むならこれ：[クリスマス後も見られるイルミネーション｜1月・2月まで続く東京・関東の名所と時間割【2027】](https://www.oshikatsu-room.com/blog/illumination-after-christmas/)**
+**▶ 次に読むならこれ：[バレンタインデートは東京のどこで？2027年2月14日（日）の時間割と、予約のコツ](https://www.oshikatsu-room.com/blog/valentine-date-tokyo-2027/)**
 
 ---
 
