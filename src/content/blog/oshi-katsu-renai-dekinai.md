@@ -70,7 +70,7 @@ intent: 'soft'
 <div class="bubble">私もずっとこれでした。推しが輝きすぎて、現実の人と話すとどうしても比べてしまっていた時期があります。でもその気持ち、すごく自然なことだと思いますよ。</div>
 </div>
 
-**▶ 次に読むならこれ：[推し活クリスマスの過ごし方10選｜推しケーキ・ぬい撮り・イルミまで【2026】](https://www.oshikatsu-room.com/blog/oshi-katsu-christmas/)**
+**▶ 次に読むならこれ：[クリスマス後も見られるイルミネーション｜1月・2月まで続く東京・関東の名所と時間割【2027】](https://www.oshikatsu-room.com/blog/illumination-after-christmas/)**
 
 ---
 

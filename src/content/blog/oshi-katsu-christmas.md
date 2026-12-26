@@ -48,7 +48,7 @@ intent: 'soft'
 <div class="bubble">恋人と過ごすだけがクリスマスじゃありません。推しと過ごすクリスマスも、立派な特別な一日ですよ。</div>
 </div>
 
-**▶ 次に読むならこれ：[六本木イルミネーション2026｜点灯時間は何時から何時まで？3か所を回る順番も](https://www.oshikatsu-room.com/blog/roppongi-illumination/)**
+**▶ 次に読むならこれ：[推しの誕生日・生誕祭は何する？祝い方のアイデア12選と、ひとり・仲間別の時間割](https://www.oshikatsu-room.com/blog/oshi-seitansai-kanzen-guide/)**
 
 ## ひとりで楽しむ、推し活クリスマス5選
 
