@@ -73,7 +73,7 @@ intent: 'soft'
 <div class="bubble">場所選びって、つい「どこがおしゃれか」で考えがちですよね。でも「どれだけ自分たちらしく過ごせるか」で選ぶと、デートの満足度がぜんぜん変わってくるんですよね。</div>
 </div>
 
-**▶ 次に読むならこれ：[六本木でクリスマスデート2026｜イルミ・マーケット・夕食を回る時間割3パターン](https://www.oshikatsu-room.com/blog/roppongi-christmas-date/)**
+**▶ 次に読むならこれ：[バレンタインデートは東京のどこで？2027年2月14日（日）の時間割と、予約のコツ](https://www.oshikatsu-room.com/blog/valentine-date-tokyo-2027/)**
 
 ---
 
