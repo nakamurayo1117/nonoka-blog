@@ -129,6 +129,8 @@ intent: 'soft'
 <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGOWP+Z6SY2+4XZI+BWVTE" alt="">
 </div>
 
+3月のはじめまで出かけるなら、「[ひな祭り2027｜東京で雛人形が見られる場所と、勝浦・鴻巣・稲取への日帰り時間割](https://www.oshikatsu-room.com/blog/hinamatsuri-tokyo-2027/)」に、雛人形が見られる場所と日帰りの時間割をまとめています。
+
 ## よくある質問
 
 **Q. 2027年の湯島天神の梅まつりはいつからですか？**
