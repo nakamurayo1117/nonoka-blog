@@ -39,7 +39,7 @@ intent: 'soft'
 - 見ごろは2月中旬から下旬。いちばん空いているのは平日の朝
 - 湯島天神と小石川後楽園は、半日で両方回れる
 
-**▶ 次に読むならこれ：[河津桜は東京から日帰りで見られる？三浦海岸・河津・都内の見頃と時間割【2027】](https://www.oshikatsu-room.com/blog/kawazuzakura-higaeri/)**
+**▶ 次に読むならこれ：[河津桜は東京から日帰りで見られる？関東の三浦海岸・木場公園と、本場の河津の見頃と時間割【2027】](https://www.oshikatsu-room.com/blog/kawazuzakura-higaeri/)**
 
 ## 東京の梅まつり2027の日程
 
