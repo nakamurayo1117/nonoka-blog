@@ -83,3 +83,5 @@
 - 陽平さんの体験メモ：docs/taiken.md
 - GSC の CSV：docs/gsc/
 - これまでの経緯：docs/handoff.md（古いところもあるので、数字や件数は現物で確かめる）
+- 自動公開：毎朝6時に scripts/auto-kiji.sh が /kiji-auto を動かす。
+- 止めるときは docs/STOP を置く。記録は docs/auto-log.md。
