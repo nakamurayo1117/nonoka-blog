@@ -62,7 +62,7 @@ intent: 'soft'
 
 チケットは日時を指定して買う形なので、先に予約しておくのがおすすめです。
 
-**▶ チームラボボーダレスの回り方はこちら：[チームラボボーダレスの前後に何する？麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
+**▶ チームラボボーダレスの回り方はこちら：[チームラボボーダレスの所要時間は？2〜3時間の目安と、麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
 
 ### 麻布台ヒルズ マーケット：10時から20時
 

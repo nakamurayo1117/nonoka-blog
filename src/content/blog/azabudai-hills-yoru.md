@@ -67,7 +67,7 @@ intent: 'soft'
 
 営業時間は店ごとに違い、チームラボボーダレスは時期によって時間が変わります。休館日も不定期です。出かける前に、公式サイトで確認してください。
 
-**▶ 次に読むならこれ：[チームラボボーダレスの前後に何する？麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
+**▶ 次に読むならこれ：[チームラボボーダレスの所要時間は？2〜3時間の目安と、麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
 
 ---
 
@@ -108,7 +108,7 @@ intent: 'soft'
 
 最終入場は20時です。夜に行くなら、19時台までに入っておくと、ゆっくり回れます。チケットは日時を指定して事前に買う形で、当日に現地で買うと料金が高くなります。
 
-**▶ チームラボボーダレスの前後の時間割はこちら：[チームラボボーダレスの前後に何する？麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
+**▶ チームラボボーダレスの前後の時間割はこちら：[チームラボボーダレスの所要時間は？2〜3時間の目安と、麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
 
 ### 夕食を23時まで
 

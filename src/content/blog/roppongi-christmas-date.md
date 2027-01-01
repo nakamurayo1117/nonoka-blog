@@ -159,7 +159,7 @@ intent: 'soft'
 
 チームラボボーダレスを入れたい場合は、こちらの時間割が使えます。
 
-**▶ チームラボボーダレスの前後の時間割はこちら：[チームラボボーダレスの前後に何する？麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
+**▶ チームラボボーダレスの前後の時間割はこちら：[チームラボボーダレスの所要時間は？2〜3時間の目安と、麻布台ヒルズで組む半日の時間割](https://www.oshikatsu-room.com/blog/azabudai-teamlab-jikanwari/)**
 
 ---
 
