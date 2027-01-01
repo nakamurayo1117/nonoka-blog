@@ -139,6 +139,8 @@ intent: 'soft'
 <img border="0" width="1" height="1" src="https://www14.a8.net/0.gif?a8mat=4BGOWP+Z6SY2+4XZI+BWVTE" alt="">
 </div>
 
+冬の日帰りをもう1つ足すなら、「[関東のいちご狩り｜東京から日帰りの時間割と、安くたくさん食べるコツ【2027】](https://www.oshikatsu-room.com/blog/kanto-ichigogari/)」に、東京から行ける産地と時間割をまとめています。
+
 ## よくある質問
 
 **Q. スキーをしない人でも、雪遊びだけで行けますか？**
